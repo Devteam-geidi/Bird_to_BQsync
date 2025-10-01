@@ -1,0 +1,5 @@
+fastapi>=0.111
+uvicorn[standard]>=0.24
+requests>=2.31
+google-cloud-bigquery>=3.16
+google-auth>=2.29
